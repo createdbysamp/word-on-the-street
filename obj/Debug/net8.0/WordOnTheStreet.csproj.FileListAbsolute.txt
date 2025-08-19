@@ -1,0 +1,14 @@
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/bin/Debug/net8.0/WordOnTheStreet
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/bin/Debug/net8.0/WordOnTheStreet.deps.json
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/bin/Debug/net8.0/WordOnTheStreet.runtimeconfig.json
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/bin/Debug/net8.0/WordOnTheStreet.dll
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/bin/Debug/net8.0/WordOnTheStreet.pdb
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.AssemblyInfoInputs.cache
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.AssemblyInfo.cs
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.csproj.CoreCompileInputs.cache
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.dll
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/refint/WordOnTheStreet.dll
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.pdb
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/WordOnTheStreet.genruntimeconfig.cache
+/Users/peezyg/Desktop/5-dotnet/WordOnTheStreet/obj/Debug/net8.0/ref/WordOnTheStreet.dll
